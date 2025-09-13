@@ -1,0 +1,17 @@
+site_name: DF no Ponto
+site_url: https://fabiofonteles1.github.io/DF-no-Ponto-IHC-
+site_author: Cauã Nicolas Pereira de Oliveira, Davi Gonçalves Leite Feitosa, Daniel Teles Brito, Fabio Santos Araújo, Enzo Fernandes Borges, Pablo Rodrigues Lima
+nav:
+  - Início: 'index.md'
+  - Sobre o aplicativo: 'sobre_o_aplicativo.md'
+  - Heurísticas:
+    - Heurísticas de Nielsen: 'heuristicas/nielsen.md'
+    - Visibilidade do status do sistema: 'heuristicas/visibilidade.md'
+    - Consistência e padronização: 'heuristicas/consistencia.md'
+    - Reconhecimento em vez de recordação: 'heuristicas/reconhecimento.md'
+    - Eficiência e flexibilidade de uso: 'heuristicas/eficiencia.md'
+    - Estética e design minimalista: 'heuristicas/estetica.md'
+  - Cronograma: 'cronograma.md'
+  - Sprints: 'sprints.md'
+  - Formulário: 'formulario.md'
+  - Integrantes: 'integrantes.md'
